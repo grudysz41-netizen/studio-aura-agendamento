@@ -1,6 +1,8 @@
 # Studio Aura — Agendamento
 
-Portal de clientes do Studio Aura. Projeto de acesso restrito, mantido pela AZAI Digital Studio.
+Portal público de clientes do Studio Aura, mantido pela AZAI Digital Studio.
+
+**[Acessar o site de agendamento](https://studio-aura-agendamento.speedy-shrew-0992.chatgpt.site)**
 
 ## Arquitetura
 - Worker ESM com interface responsiva, catálogo, disponibilidade e reserva.
@@ -22,4 +24,4 @@ Nunca coloque credenciais reais no repositório, no HTML ou no JavaScript execut
 ## Direitos autorais
 Código proprietário. Consulte [LICENSE](LICENSE) e [SECURITY.md](SECURITY.md). Imagens e materiais de terceiros não são abrangidos por direitos exclusivos da AZAI.
 
-O repositório armazena código-fonte; não publica nem altera o site hospedado. A integração depende da configuração de servidor.
+Este repositório público armazena código-fonte; a aplicação está hospedada separadamente na nuvem, não no GitHub Pages. A integração depende da configuração de servidor.
